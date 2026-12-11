@@ -1,0 +1,285 @@
+id,fecha,producto,categoria,cantidad,precio,region
+V2023-001,2023-01-15,Laptop EliteBook 840,Tecnología,2,1499.99,Norte
+V2023-002,2023-02-03,Monitor 24" Curvo,Periféricos,5,299.50,Centro
+V2023-003,2023-03-21,Teclado mecánico RGB,"Gaming, Periféricos",8,89.90,Sur
+V2023-004,2023-04-10,Router Wi-Fi 6,Redes,15,75.25,Centro
+V2023-005,2023-05-05,SSD 1TB NVMe,"Componentes, Almacenamiento",12,129.00,Norte
+V2023-006,2023-06-18,Licencia Office 365,Software,30,99.00,Sur
+V2023-007,2023-07-22,Impresora LaserJet Pro,Oficina,7,350.75,Centro
+V2023-008,2023-08-14,Webcam 4K,Periféricos,25,45.60,Norte
+V2023-009,2023-09-30,Tablet Android 10",Tecnología,9,329.00,Sur
+V2023-010,2023-10-11,Mouse ergonómico inalámbrico,"Salud, Periféricos",18,42.99,Centro
+V2023-011,2023-11-05,Disco Duro Externo 2TB,Almacenamiento,14,89.95,Este
+V2023-012,2023-12-12,Auriculares con cancelación de ruido,"Audio, Periféricos",22,199.00,Oeste
+V2024-001,2024-01-08,Tarjeta Gráfica RTX 4080,"Componentes, Gaming",3,1199.00,Norte
+V2024-002,2024-02-14,Silla ergonómica ejecutiva,"Oficina, Salud",5,450.00,Sur
+V2024-003,2024-03-19,Monitor 32" 4K,"Tecnología, Periféricos",9,499.99,Centro
+V2024-004,2024-04-03,Kit de desarrollo IoT,Tecnología,11,149.50,Norte
+V2024-005,2024-05-22,Altavoz inteligente,"Tecnología, Audio",35,89.95,Oeste
+V2024-006,2024-06-07,Licencia Adobe Creative Cloud,Software,20,79.99,Sur
+V2024-007,2024-07-15,Proyector Full HD,"Video, Oficina",6,429.00,Este
+V2024-008,2024-08-29,Tableta gráfica profesional,"Periféricos, Diseño",8,299.00,Norte
+V2024-009,2024-09-11,Drone 4K con estabilizador,Tecnología,4,599.00,Centro
+V2024-010,2024-10-30,Consola de videojuegos última generación,"Gaming, Entretenimiento",7,549.95,Sur
+V2024-011,2024-11-17,Smartwatch deportivo,"Tecnología, Salud",19,159.00,Oeste
+V2024-012,2024-12-05,Cámara DSLR profesional,Fotografía,3,1299.00,Norte
+V2023-013,2023-01-22,Hub USB-C 8 puertos,Accesorios,40,34.99,Centro
+V2023-014,2023-02-17,Teclado inalámbrico slim,Periféricos,27,45.25,Sur
+V2023-015,2023-03-29,Disipador para laptop,Accesorios,50,19.99,Este
+V2023-016,2023-04-18,Router mesh Wi-Fi 6E,Redes,8,299.00,Norte
+V2023-017,2023-05-30,SSD M.2 2TB,"Componentes, Almacenamiento",10,189.00,Oeste
+V2023-018,2023-06-11,Licencia antivirus 3 años,Software,45,69.95,Centro
+V2023-019,2023-07-07,Monitor portátil 15.6","Periféricos, Tecnología",12,229.00,Sur
+V2023-020,2023-08-25,Impresora multifunción inkjet,Oficina,15,189.75,Norte
+V2023-021,2023-09-13,Webcam streaming 1080p,Periféricos,33,59.99,Este
+V2023-022,2023-10-28,Mouse vertical ergonómico,"Salud, Periféricos",24,52.50,Oeste
+V2023-023,2023-11-20,Disco NAS 4TB,"Almacenamiento, Redes",7,499.00,Centro
+V2023-024,2023-12-15,Auriculares gaming 7.1,"Audio, Gaming",18,129.00,Sur
+V2024-013,2024-01-19,Tarjeta madre gaming,"Componentes, Gaming",6,289.00,Norte
+V2024-014,2024-02-27,Monitor curvo gaming 240Hz,"Gaming, Periféricos",4,699.00,Oeste
+V2024-015,2024-03-08,Silla gaming profesional,"Gaming, Oficina",9,399.50,Centro
+V2024-016,2024-04-22,Kit de realidad virtual,"Tecnología, Gaming",11,349.99,Sur
+V2024-017,2024-05-17,Smart home hub,"Tecnología, Domótica",25,89.95,Este
+V2024-018,2024-06-25,Licencia sistema operativo,Software,30,139.00,Norte
+V2024-019,2024-07-12,Proyector mini portátil,"Video, Tecnología",16,159.00,Oeste
+V2024-020,2024-08-08,Tableta digitalizadora gráfica,"Diseño, Periféricos",7,229.00,Centro
+V2024-021,2024-09-26,Drone profesional con cámara 8K,Tecnología,3,899.00,Sur
+V2024-022,2024-10-15,Consola portátil retro,"Gaming, Entretenimiento",28,149.95,Norte
+V2024-023,2024-11-11,Smartwatch premium con ECG,"Salud, Tecnología",14,299.00,Este
+V2024-024,2024-12-03,Cámara mirrorless 4K,Fotografía,5,1099.00,Oeste
+V2023-025,2023-01-30,Cargador rápido 100W,Accesorios,60,29.99,Centro
+V2023-026,2023-02-26,Teclado mecánico compacto,Periféricos,19,79.90,Sur
+V2023-027,2023-03-14,Base refrigeradora para laptop,Accesorios,42,34.50,Norte
+V2023-028,2023-04-29,Switch administrable 24 puertos,Redes,4,199.00,Oeste
+V2023-029,2023-05-19,Memoria RAM 32GB DDR5,"Componentes, Computación",13,129.95,Centro
+V2023-030,2023-06-28,Suite de productividad empresarial,Software,8,249.00,Sur
+V2023-031,2023-07-31,Monitor táctil 27","Periféricos, Tecnología",6,399.00,Este
+V2023-032,2023-08-11,Impresora térmica para tickets,Oficina,35,189.00,Norte
+V2023-033,2023-09-21,Webcam corporativa con privacidad,Periféricos,21,89.75,Oeste
+V2023-034,2023-10-05,Mouse trackball industrial,"Periféricos, Salud",16,74.30,Centro
+V2023-035,2023-11-29,Sistema de backup en la nube,"Almacenamiento, Software",9,199.95,Sur
+V2023-036,2023-12-24,Auriculares deportivos Bluetooth,"Audio, Fitness",27,59.99,Norte
+V2024-025,2024-01-26,Procesador gama alta,"Componentes, Computación",4,599.00,Este
+V2024-026,2024-02-21,Monitor OLED 34" ultrawide,"Tecnología, Gaming",7,1299.00,Oeste
+V2024-027,2024-03-28,Mesa de pie motorizada,"Oficina, Salud",5,699.50,Centro
+V2024-028,2024-04-17,Gafas de realidad aumentada,"Tecnología, Innovación",12,449.00,Sur
+V2024-029,2024-05-29,Termostato inteligente,"Domótica, Tecnología",18,129.95,Norte
+V2024-030,2024-06-14,Software de diseño 3D profesional,Software,10,599.00,Este
+V2024-031,2024-07-29,Proyector láser 4K HDR,"Video, Entretenimiento",3,3499.00,Oeste
+V2024-032,2024-08-19,Tableta para dibujo profesional,"Diseño, Arte",6,499.00,Centro
+V2024-033,2024-09-15,Drone agrícola profesional,Tecnología,2,2999.00,Sur
+V2024-034,2024-10-24,Consola retro mini clásica,"Gaming, Coleccionismo",45,89.99,Norte
+V2024-035,2024-11-30,Smartwatch para niños,"Tecnología, Niños",22,79.50,Este
+V2024-036,2024-12-12,Cámara instantánea con impresora,Fotografía,15,149.00,Oeste
+V2023-037,2023-01-07,Batería externa 20000mAh,Accesorios,50,49.95,Centro
+V2023-038,2023-02-14,Teclado numérico mecánico,Periféricos,23,35.25,Sur
+V2023-039,2023-03-03,Soporte ajustable para monitor,Accesorios,38,42.99,Norte
+V2023-040,2023-04-26,Sistema de seguridad IP para redes,Redes,9,299.00,Oeste
+V2023-041,2023-05-23,Disipador líquido para CPU,"Componentes, Refrigeración",11,149.00,Centro
+V2023-042,2023-06-30,Software de gestión de proyectos,Software,17,299.95,Sur
+V2023-043,2023-07-18,Monitor portátil USB-C 17","Tecnología, Portátil",8,279.00,Este
+V2023-044,2023-08-31,Impresora de etiquetas industriales,Oficina,13,249.50,Norte
+V2023-045,2023-09-27,Webcam para streaming 4K,Periféricos,15,129.00,Oeste
+V2023-046,2023-10-19,Mouse gaming inalámbrico ligero,"Gaming, Periféricos",20,119.95,Centro
+V2023-047,2023-11-15,Servidor NAS empresarial,"Almacenamiento, Redes",4,899.00,Sur
+V2023-048,2023-12-08,Auriculares con micrófono desmontable,"Audio, Comunicaciones",29,179.00,Norte
+V2024-037,2024-01-13,Placa base workstation,"Componentes, Computación",7,399.00,Este
+V2024-038,2024-02-09,Monitor gaming 360Hz,"Gaming, Tecnología",5,799.00,Oeste
+V2024-039,2024-03-25,Silla ergonómica para gaming,"Gaming, Oficina",10,549.50,Centro
+V2024-040,2024-04-05,Kit de desarrollo de realidad virtual,"Tecnología, Programación",14,299.00,Sur
+V2024-041,2024-05-31,Cerradura inteligente con huella,"Domótica, Seguridad",21,199.95,Norte
+V2024-042,2024-06-22,Software de edición de video profesional,Software,9,399.00,Este
+V2024-043,2024-07-14,Proyector portátil para camping,"Video, Outdoor",25,279.00,Oeste
+V2024-044,2024-08-27,Tableta para firma electrónica,"Oficina, Legal",30,199.00,Centro
+V2024-045,2024-09-19,Drone para inspecciones industriales,Tecnología,3,2499.00,Sur
+V2024-046,2024-10-11,Consola retro con 500 juegos,"Gaming, Nostalgia",40,129.99,Norte
+V2024-047,2024-11-25,Smartwatch para deportes acuáticos,"Deportes, Tecnología",16,249.00,Este
+V2024-048,2024-12-19,Cámara 360 grados 8K,Fotografía,7,499.00,Oeste
+V2023-049,2023-01-04,Adaptador USB-C a HDMI,Accesorios,55,19.99,Centro
+V2023-050,2023-02-23,Teclado para karaoke,Periféricos,31,29.50,Sur
+V2023-051,2023-03-17,Organizador de cables,Accesorios,47,15.25,Norte
+V2023-052,2023-04-14,Firewall empresarial UTM,Redes,6,799.00,Oeste
+V2023-053,2023-05-28,Ventilador RGB para gabinete,"Componentes, Refrigeración",24,29.95,Centro
+V2023-054,2023-06-21,Software de contabilidad avanzada,Software,12,349.00,Sur
+V2023-055,2023-07-26,Monitor médico especializado,"Tecnología, Salud",4,899.00,Este
+V2023-056,2023-08-17,Impresora de recibos portátil,Oficina,28,149.75,Norte
+V2023-057,2023-09-23,Webcam con seguimiento automático,Periféricos,17,199.00,Oeste
+V2023-058,2023-10-31,Mouse para CAD profesional,"Diseño, Periféricos",9,159.50,Centro
+V2023-059,2023-11-28,Sistema de almacenamiento en cinta,"Almacenamiento, Backup",2,1299.00,Sur
+V2023-060,2023-12-13,Auriculares para estudio de grabación,"Audio, Producción",11,349.00,Norte
+V2024-049,2024-01-17,Tarjeta de red 10GbE,"Componentes, Redes",8,149.00,Este
+V2024-050,2024-02-28,Monitor para simuladores de vuelo,"Gaming, Profesional",3,1499.00,Oeste
+V2024-051,2024-03-14,Mesa de conferencias inteligente,"Oficina, Tecnología",4,2999.50,Centro
+V2024-052,2024-04-25,Kit de hologramas 3D,"Tecnología, Innovación",7,599.00,Sur
+V2024-053,2024-05-21,Sensor de calidad del aire,"Domótica, Salud",32,89.95,Norte
+V2024-054,2024-06-29,Software de arquitectura BIM,Software,6,999.00,Este
+V2024-055,2024-07-26,Proyector 3D profesional,"Video, Entretenimiento",2,4999.00,Oeste
+V2024-056,2024-08-15,Tableta para restaurantes,"Hostelería, Tecnología",19,349.00,Centro
+V2024-057,2024-09-28,Drone para cartografía profesional,Tecnología,1,5499.00,Sur
+V2024-058,2024-10-22,Consola retro portátil,"Gaming, Coleccionismo",38,79.99,Norte
+V2024-059,2024-11-19,Smartwatch para bomberos,"Seguridad, Tecnología",5,599.00,Este
+V2024-060,2024-12-10,Cámara de seguridad con IA,"Seguridad, Domótica",43,129.00,Oeste
+V2023-061,2023-01-19,Hub Thunderbolt 4,Accesorios,16,129.95,Centro
+V2023-062,2023-02-11,Teclado para DJ profesional,"Audio, Periféricos",8,249.00,Sur
+V2023-063,2023-03-30,Maletín antirrobo para laptop,Accesorios,21,89.99,Norte
+V2023-064,2023-04-23,Switch PoE industrial,Redes,10,499.00,Oeste
+V2023-065,2023-05-14,Kit de overclocking avanzado,"Componentes, Gaming",4,299.00,Centro
+V2023-066,2023-06-27,Software de inteligencia empresarial,Software,7,1499.00,Sur
+V2023-067,2023-07-11,Monitor para control de tráfico,"Tecnología, Seguridad",5,1199.00,Este
+V2023-068,2023-08-28,Impresora de brazo robótico,Oficina,2,8999.00,Norte
+V2023-069,2023-09-17,Webcam para telemedicina,"Salud, Tecnología",9,349.00,Oeste
+V2023-070,2023-10-14,Mouse para personas con discapacidad,"Salud, Periféricos",12,89.95,Centro
+V2023-071,2023-11-23,Sistema de almacenamiento empresarial,"Almacenamiento, Cloud",3,4999.00,Sur
+V2023-072,2023-12-29,Microfonos de estudio profesional,"Audio, Producción",14,499.00,Norte
+V2024-061,2024-01-29,Tarjeta capturadora 4K,"Componentes, Video",11,299.00,Este
+V2024-062,2024-02-13,Monitor para control industrial,"Industrial, Tecnología",6,899.00,Oeste
+V2024-063,2024-03-31,Sistema de videoconferencia 360,"Oficina, Comunicaciones",8,2499.50,Centro
+V2024-064,2024-04-28,Gafas de realidad virtual empresarial,"Tecnología, Corporativo",15,799.00,Sur
+V2024-065,2024-05-16,Riego inteligente con sensores,"Domótica, Jardinería",27,149.95,Norte
+V2024-066,2024-06-24,Software de simulación científica,Software,5,2499.00,Este
+V2024-067,2024-07-31,Proyector para planetarios,"Video, Educación",1,9999.00,Oeste
+V2024-068,2024-08-21,Tableta para firmas legales,"Legal, Oficina",20,299.00,Centro
+V2024-069,2024-09-12,Drone para cine profesional,Cine,2,8999.00,Sur
+V2024-070,2024-10-17,Consola arcade profesional,"Gaming, Entretenimiento",9,1999.00,Norte
+V2024-071,2024-11-28,Smartwatch para montañismo,"Deportes, Aventura",7,399.00,Este
+V2024-072,2024-12-14,Cámara térmica para inspecciones,"Seguridad, Industrial",4,1499.00,Oeste
+V2023-073,2023-01-26,Cargador solar portátil,Accesorios,36,79.99,Centro
+V2023-074,2023-02-25,Teclado para control de iluminación,"Audio, Escenario",5,499.00,Sur
+V2023-075,2023-03-13,Maletín blindado para equipos,Accesorios,15,299.00,Norte
+V2023-076,2023-04-30,Servidor rack 2U,"Redes, Computación",3,2999.00,Oeste
+V2023-077,2023-05-20,Kit de refrigeración extrema,"Componentes, Gaming",8,499.00,Centro
+V2023-078,2023-06-16,Software de diseño de moda 3D,Software,13,599.00,Sur
+V2023-079,2023-07-29,Monitor para control aéreo,"Tecnología, Aviación",2,4999.00,Este
+V2023-080,2023-08-19,Impresora 3D industrial,Manufactura,4,8999.00,Norte
+V2023-081,2023-09-26,Webcam para astronomía,"Ciencia, Tecnología",6,1299.00,Oeste
+V2023-082,2023-10-28,Mouse para cirugía robótica,"Salud, Tecnología",1,4999.00,Centro
+V2023-083,2023-11-17,Sistema de almacenamiento en DNA,"Tecnología, Futuro",1,99999.00,Sur
+V2023-084,2023-12-31,Mezclador digital profesional,"Audio, Producción",3,3499.00,Norte
+V2024-073,2024-01-25,Placa base para servidores,"Componentes, Enterprise",5,799.00,Este
+V2024-074,2024-02-22,Monitor para simulador de conducción,"Gaming, Automoción",4,1999.00,Oeste
+V2024-075,2024-03-29,Sistema de traducción simultánea,"Tecnología, Comunicación",9,1499.50,Centro
+V2024-076,2024-04-19,Exoesqueleto robótico industrial,"Tecnología, Manufactura",2,29999.00,Sur
+V2024-077,2024-05-27,Enchufe inteligente con monitorización,"Domótica, Energía",40,39.95,Norte
+V2024-078,2024-06-18,Software de predicción meteorológica,Software,7,4999.00,Este
+V2024-079,2024-07-22,Proyector holográfico interactivo,"Video, Innovación",1,14999.00,Oeste
+V2024-080,2024-08-30,Tableta para agricultura de precisión,"Agricultura, Tecnología",12,899.00,Centro
+V2024-081,2024-09-21,Drone para entrega médica,"Salud, Logística",5,12999.00,Sur
+V2024-082,2024-10-26,Maquina arcade vintage restaurada,"Gaming, Coleccionismo",1,3499.00,Norte
+V2024-083,2024-11-15,Smartwatch para astronautas,"Aeroespacial, Tecnología",1,9999.00,Este
+V2024-084,2024-12-27,Cámara para microscopía electrónica,"Ciencia, Investigación",1,49999.00,Oeste
+V2023-085,2023-01-14,Adaptador cuántico USB,"Tecnología, Futuro",1,4999.00,Centro
+V2023-086,2023-02-20,Teclado para control de drones,"Tecnología, Drones",7,299.00,Sur
+V2023-087,2023-03-27,Estuche para quantum computing,Accesorios,1,9999.00,Norte
+V2023-088,2023-04-17,Router cuántico experimental,"Tecnología, Investigación",1,29999.00,Oeste
+V2023-089,2023-05-25,Chip de neuromorphic computing,"Componentes, IA",1,19999.00,Centro
+V2023-090,2023-06-19,Software de simulación cuántica,Software,2,14999.00,Sur
+V2023-091,2023-07-30,Monitor de curvatura espacial,"Tecnología, Ciencia",1,49999.00,Este
+V2023-092,2023-08-23,Impresora de órganos humanos,"Salud, Biotecnología",1,99999.00,Norte
+V2023-093,2023-09-19,Webcam para nanotecnología,"Ciencia, Investigación",1,14999.00,Oeste
+V2023-094,2023-10-27,Mouse de control gravitatorio,"Tecnología, Innovación",1,7999.00,Centro
+V2023-095,2023-11-26,Disco de estado sólido cuántico,"Almacenamiento, Futuro",1,29999.00,Sur
+V2023-096,2023-12-22,Sintetizador cuántico de sonido,"Audio, Innovación",1,24999.00,Norte
+V2024-085,2024-01-31,Procesador fotónico,"Componentes, Futuro",1,49999.00,Este
+V2024-086,2024-02-29,Monitor de materia oscura,"Ciencia, Investigación",1,99999.00,Oeste
+V2024-087,2024-03-22,Interfaz cerebro-computadora,"Tecnología, Neurociencia",1,149999.00,Centro
+V2024-088,2024-04-21,Generador de campos de fuerza,"Tecnología, Seguridad",1,499999.00,Sur
+V2024-089,2024-05-30,Termostato cuántico,"Domótica, Futuro",1,29999.00,Norte
+V2024-090,2024-06-28,Software de viaje temporal teórico,Software,1,999999.00,Este
+V2024-091,2024-07-25,Proyector de realidades alternativas,"Video, Innovación",1,249999.00,Oeste
+V2024-092,2024-08-31,Tableta de antimateria,"Tecnología, Física",1,1999999.00,Centro
+V2024-093,2024-09-27,Drone de teletransporte,"Logística, Futuro",1,4999999.00,Sur
+V2024-094,2024-10-29,Consola de multiversos,"Gaming, Teoría",1,9999999.00,Norte
+V2024-095,2024-11-26,Smartwatch de curvatura temporal,"Tecnología, Futuro",1,1499999.00,Este
+V2024-096,2024-12-31,Cámara de agujeros de gusano,"Ciencia, Exploración",1,4999999.00,Oeste
+V2024-097,2024-01-03,"Smartphone plegable 8\"",Tecnología,18,1299.99,Norte
+V2024-098,2024-01-11,"Monitor curvo 34\" 1440p","Tecnología, Oficina",9,429.50,Sur
+V2024-099,2024-01-19,Teclado inalámbrico silencioso,Periféricos,25,59.90,Centro
+V2024-100,2024-01-27,Disco SSD SATA 1TB,Almacenamiento,22,89.99,Este
+V2024-101,2024-02-04,"Licencia Windows 11 Pro",Software,40,179.00,Oeste
+V2024-102,2024-02-12,Impresora láser monocromática,Oficina,11,229.75,Norte
+V2024-103,2024-02-20,Webcam con micrófono integrado,Periféricos,33,49.95,Sur
+V2024-104,2024-02-28,"Mouse gaming 16,000 DPI","Gaming, Periféricos",15,79.00,Centro
+V2024-105,2024-03-07,Router Wi-Fi 6 dual-band,Redes,17,89.25,Este
+V2024-106,2024-03-15,Auriculares Bluetooth deportivos,"Audio, Fitness",28,69.99,Oeste
+V2024-107,2024-03-23,"Tarjeta gráfica RTX 3060","Componentes, Gaming",8,399.00,Norte
+V2024-108,2024-03-31,Silla ergonómica básica,"Oficina, Salud",12,299.50,Sur
+V2024-109,2024-04-08,Tablet 10.4" Android 13,Tecnología,14,279.00,Centro
+V2024-110,2024-04-16,Hub USB 3.0 7 puertos,Accesorios,45,34.99,Este
+V2024-111,2024-04-24,Disco duro externo 5TB,Almacenamiento,10,129.95,Oeste
+V2024-112,2024-05-02,"Software antivirus 1 año",Software,60,39.99,Norte
+V2024-113,2024-05-10,Monitor 27" IPS Full HD,"Tecnología, Oficina",7,229.00,Sur
+V2024-114,2024-05-18,Teclado mecánico retroiluminado,Periféricos,19,89.90,Centro
+V2024-115,2024-05-26,Webcam 1080p con trípode,Periféricos,26,55.00,Este
+V2024-116,2024-06-03,"Mouse vertical ergonómico","Salud, Periféricos",21,64.99,Oeste
+V2024-117,2024-06-11,Switch gigabit 8 puertos,Redes,14,69.99,Norte
+V2024-118,2024-06-19,Auriculares con cancelación activa,"Audio, Viajes",23,149.00,Sur
+V2024-119,2024-06-27,"Procesador Ryzen 5 5600X","Componentes, Computación",9,199.00,Centro
+V2024-120,2024-07-05,"Silla ejecutiva cuero sintético","Oficina, Lujo",6,499.50,Este
+V2024-121,2024-07-13,Smartwatch monitoreo salud,"Tecnología, Bienestar",31,159.95,Oeste
+V2024-122,2024-07-21,Adaptador USB-C a Ethernet,Accesorios,50,19.99,Norte
+V2024-123,2024-07-29,SSD NVMe 500GB,"Componentes, Almacenamiento",16,79.99,Sur
+V2024-124,2024-08-06,"Licencia Microsoft 365 Family",Software,25,99.00,Centro
+V2024-125,2024-08-14,Impresora térmica portátil,Oficina,18,149.00,Este
+V2024-126,2024-08-22,Webcam para streaming,Periféricos,29,89.95,Oeste
+V2024-127,2024-08-30,"Mouse inalámbrico silencioso","Periféricos, Oficina",35,35.50,Norte
+V2024-128,2024-09-07,Access Point Wi-Fi 6,Redes,13,129.00,Sur
+V2024-129,2024-09-15,Auriculares gaming 7.1 surround,"Audio, Gaming",17,119.00,Centro
+V2024-130,2024-09-23,"Placa madre B550","Componentes, Computación",11,149.99,Este
+V2024-131,2024-10-01,"Mesa escritorio ajustable","Oficina, Ergonomía",8,399.00,Oeste
+V2024-132,2024-10-09,Fitness tracker resistencia agua,"Salud, Deportes",42,79.99,Norte
+V2024-133,2024-10-17,Cargador GaN 65W,Accesorios,38,45.25,Sur
+V2024-134,2024-10-25,HDD interno 4TB 7200RPM,Almacenamiento,9,99.95,Centro
+V2024-135,2024-11-02,"Software contabilidad PYME",Software,15,299.00,Este
+V2024-136,2024-11-10,Monitor 24" VA 75Hz,"Tecnología, Oficina",20,159.00,Oeste
+V2024-137,2024-11-18,Teclado membrana antivirus,Periféricos,40,29.99,Norte
+V2024-138,2024-11-26,Webcam con luz integrada,Periféricos,27,74.50,Sur
+V2024-139,2024-12-04,"Mouse trackball industrial","Periféricos, Diseño",14,89.00,Centro
+V2024-140,2024-12-12,Router gaming tri-band,Redes,7,199.99,Este
+V2024-141,2024-12-20,Auriculares deportivos resistencia sudor,"Audio, Fitness",33,49.95,Oeste
+V2024-142,2024-12-28,"RAM 16GB DDR4 3200MHz","Componentes, Computación",24,69.99,Norte
+V2025-001,2025-01-05,Silla secretarial mesh,"Oficina, Ergonomía",16,249.50,Sur
+V2025-002,2025-01-13,Smartphone resistente agua y polvo,Tecnología,19,599.00,Centro
+V2025-003,2025-01-21,Batería externa 10000mAh,Accesorios,55,29.99,Este
+V2025-004,2025-01-29,SSD externo USB-C 1TB,Almacenamiento,12,109.95,Oeste
+V2025-005,2025-02-06,"Software gestión restaurante",Software,8,499.00,Norte
+V2025-006,2025-02-14,Impresora multifunción color,Oficina,10,299.00,Sur
+V2025-007,2025-02-22,Webcam 4K autofocus,Periféricos,15,129.00,Centro
+V2025-008,2025-03-02,"Mouse gaming alámbrico 25K DPI","Gaming, Periféricos",22,89.99,Este
+V2025-009,2025-03-10,Switch PoE 16 puertos,Redes,6,349.00,Oeste
+V2025-010,2025-03-18,Auriculares diadema ajustable,"Audio, Comunicación",30,89.50,Norte
+V2025-011,2025-03-26,"Procesador Intel i5-12400F","Componentes, Computación",13,179.95,Sur
+V2025-012,2025-04-03,"Escritorio pie de altura","Oficina, Ergonomía",9,599.00,Centro
+V2025-013,2025-04-11,Smartband monitoreo sueño,"Salud, Bienestar",47,59.99,Este
+V2025-014,2025-04-19,Hub Thunderbolt 4,Accesorios,11,149.95,Oeste
+V2025-015,2025-04-27,HDD NAS 8TB,"Almacenamiento, Redes",5,199.00,Norte
+V2025-016,2025-05-05,"Licencia Adobe Photoshop",Software,28,239.00,Sur
+V2025-017,2025-05-13,Monitor 32" 4K UHD,"Tecnología, Diseño",7,429.00,Centro
+V2025-018,2025-05-21,Teclado inalámbrico compacto,Periféricos,31,45.00,Este
+V2025-019,2025-05-29,Webcam con privacidad física,Periféricos,24,69.95,Oeste
+V2025-020,2025-06-06,"Mouse ergonómico inalámbrico","Salud, Periféricos",36,54.99,Norte
+V2025-021,2025-06-14,Firewall UTM empresarial,Redes,4,899.00,Sur
+V2025-022,2025-06-22,Auriculares con micrófono boom,"Audio, Comunicación",29,129.50,Centro
+V2025-023,2025-06-30,"Tarjeta gráfica RX 6700 XT","Componentes, Gaming",10,369.00,Este
+V2025-024,2025-07-08,Silla conferencias ejecutiva,"Oficina, Reuniones",8,699.00,Oeste
+V2025-025,2025-07-16,Tablet Windows 11 11\",Tecnología,14,499.95,Norte
+V2025-026,2025-07-24,Cargador inalámbrico 15W,Accesorios,52,34.50,Sur
+V2025-027,2025-08-01,SSD M.2 2TB PCIe 4.0,"Componentes, Almacenamiento",17,149.99,Centro
+V2025-028,2025-08-09,"Software programación IDE",Software,21,159.00,Este
+V2025-029,2025-08-17,Impresora sublimación tazas,Oficina,6,349.00,Oeste
+V2025-030,2025-08-25,Webcam 90° campo visión,Periféricos,34,59.99,Norte
+V2025-031,2025-09-02,"Mouse bolígrafo digital","Diseño, Periféricos",11,119.00,Sur
+V2025-032,2025-09-10,Access Point exterior,Redes,9,179.95,Centro
+V2025-033,2025-09-18,Auriculares estudio monitoreo,"Audio, Producción",16,199.00,Este
+V2025-034,2025-09-26,"Fuente poder 750W Gold","Componentes, Computación",15,129.95,Oeste
+V2025-035,2025-10-04,Archivador metálico 4 cajones,"Oficina, Organización",13,189.00,Norte
+V2025-036,2025-10-12,Smartwatch NFC pagos móviles,Tecnología,39,229.00,Sur
+V2025-037,2025-10-20,Estuche rígido para laptop,Accesorios,28,49.99,Centro
+V2025-038,2025-10-28,Disco duro portátil 2TB,Almacenamiento,20,89.00,Este
+V2025-039,2025-11-05,"Software CRM básico",Software,18,199.95,Oeste
+V2025-040,2025-11-13,Monitor ultra wide 29",Tecnología,11,299.50,Norte
+V2025-041,2025-11-21,Teclado retro mecánico 65%,Periféricos,23,99.00,Sur
+V2025-042,2025-11-29,Webcam con seguimiento facial,Periféricos,19,149.00,Centro
+V2025-043,2025-12-07,"Mouse trackpad inalámbrico","Periféricos, Diseño",25,79.95,Este
+V2025-044,2025-12-15,Rack servidor 12U,"Redes, Data Center",3,899.00,Oeste
+V2025-045,2025-12-23,Auriculares corredores sin cables,"Audio, Deportes",41,69.99,Norte
+V2025-046,2025-12-31,"Placa madre micro-ATX","Componentes, Computación",12,119.00,Sur
