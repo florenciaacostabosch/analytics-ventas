@@ -42,3 +42,40 @@ def transformar_datos(df: pd.DataFrame) -> pd.DataFrame:
     ).reset_index()
     return df_agregado
 
+
+# 4. JOINs y window functions
+def analizar_clientes(ventas: pd.DataFrame, clientes: pd.DataFrame) -> pd.DataFrame:
+    # LEFT JOIN: ventas + clientes
+    merged = pd.merge(ventas, clientes, how="left", on="region")
+
+    # Window function: ranking dentro de cada segmento
+    merged["rank_ventas"] = merged.groupby("segmento")["total_ventas"].rank(
+        method="dense", ascending=False
+    )
+
+    # Equivalente a una CTE
+    cte = merged[merged["rank_ventas"] <= 3].copy()
+    return cte
+
+
+if __name__ == "__main__":
+    ventas, clientes = cargar_datos(RUTA_CSV, RUTA_JSON)
+
+    if ventas is not None and clientes is not None:
+        try:
+            # Transformación principal
+            df_ventas = transformar_datos(ventas)
+
+            # Análisis avanzado
+            top_clientes = analizar_clientes(df_ventas, clientes)
+
+            # Guardar resultados
+            os.makedirs("resultados", exist_ok=True)
+            df_ventas.to_csv("resultados/ventas_por_categoria.csv", index=False)
+            top_clientes.to_parquet("resultados/top_clientes.parquet")
+            print("Resultados guardados en la carpeta 'resultados'")
+
+        except Exception as e:
+            print(f"Error en el procesamiento: {e}")
+
+
