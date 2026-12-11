@@ -24,3 +24,21 @@ def cargar_datos(ruta_csv: str, ruta_json: str) -> tuple:
     except Exception as e:
         print(f"Error inesperado: {e}")
         return None, None
+
+
+# 3. Transformación
+def transformar_datos(df: pd.DataFrame) -> pd.DataFrame:
+    # WHERE: filtrar por región y categorías válidas
+    mask = (df["region"] == REGION_FILTRO) & (df["categoria"].isin(CATEGORIAS_VALIDAS))
+    df_filtrado = df.loc[mask].copy()
+
+    # SELECT: crear nueva columna
+    df_filtrado["venta_total"] = df_filtrado["cantidad"] * df_filtrado["precio"]
+
+    # GROUP BY: ventas por región y categoría
+    df_agregado = df_filtrado.groupby(["region", "categoria"]).agg(
+        total_ventas=("venta_total", "sum"),
+        promedio_precio=("precio", "mean"),
+    ).reset_index()
+    return df_agregado
+
