@@ -1,0 +1,182 @@
+[
+  {
+    "cliente_id": "C001",
+    "nombre": "Juan Pérez",
+    "region": "Centro",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C002",
+    "nombre": "María Rodríguez",
+    "region": "Oeste",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C003",
+    "nombre": "Carlos Gómez",
+    "region": "Norte",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C004",
+    "nombre": "Laura Mendoza",
+    "region": "Este",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C005",
+    "nombre": "Pedro Ríos",
+    "region": "Sur",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C006",
+    "nombre": "Ana Torres",
+    "region": "Centro",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C007",
+    "nombre": "Luis Cárdenas",
+    "region": "Oeste",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C008",
+    "nombre": "Sofía Jiménez",
+    "region": "Norte",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C009",
+    "nombre": "Diego Ruiz",
+    "region": "Centro",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C010",
+    "nombre": "Camila Herrera",
+    "region": "Este",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C011",
+    "nombre": "Jorge Silva",
+    "region": "Sur",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C012",
+    "nombre": "Valentina Castro",
+    "region": "Norte",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C013",
+    "nombre": "Felipe Vargas",
+    "region": "Centro",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C014",
+    "nombre": "Daniela Moreno",
+    "region": "Oeste",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C015",
+    "nombre": "Andrés Martínez",
+    "region": "Sur",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C016",
+    "nombre": "Paula Ramírez",
+    "region": "Este",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C017",
+    "nombre": "Esteban López",
+    "region": "Centro",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C018",
+    "nombre": "Manuela Rojas",
+    "region": "Norte",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C019",
+    "nombre": "Ricardo Acosta",
+    "region": "Oeste",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C020",
+    "nombre": "Isabela Franco",
+    "region": "Centro",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C021",
+    "nombre": "Tomás Arias",
+    "region": "Este",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C022",
+    "nombre": "Daniel Sánchez",
+    "region": "Norte",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C023",
+    "nombre": "Juliana Beltrán",
+    "region": "Sur",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C024",
+    "nombre": "Santiago Navarro",
+    "region": "Centro",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C025",
+    "nombre": "Gabriela Patiño",
+    "region": "Oeste",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C026",
+    "nombre": "David Niño",
+    "region": "Norte",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C027",
+    "nombre": "Natalia Salazar",
+    "region": "Este",
+    "segmento": "Empresarial"
+  },
+  {
+    "cliente_id": "C028",
+    "nombre": "Sebastián León",
+    "region": "Sur",
+    "segmento": "Gobierno"
+  },
+  {
+    "cliente_id": "C029",
+    "nombre": "Luisa Peña",
+    "region": "Centro",
+    "segmento": "Individual"
+  },
+  {
+    "cliente_id": "C030",
+    "nombre": "Alejandro Prieto",
+    "region": "Oeste",
+    "segmento": "Empresarial"
+  }
+]
